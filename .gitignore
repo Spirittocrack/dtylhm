@@ -1,0 +1,21 @@
+node_modules/
+dist/
+coverage/
+.turbo/
+*.tsbuildinfo
+.DS_Store
+*.log
+.stellar-outbox.json*
+
+# Environment — never commit real values; .env.example is the template
+.env
+.env.*
+!.env.example
+
+# Generated
+apps/api/src/generated/
+
+# Test output
+apps/web/playwright-report/
+apps/web/test-results/
+apps/web/screenshots/

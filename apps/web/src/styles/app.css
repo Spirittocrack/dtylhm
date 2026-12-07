@@ -1,0 +1,6 @@
+/* 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh */
+@import 'tailwindcss';
+@import '@lumen/ui/styles.css';
+
+/* Workspace packages sit behind symlinks, which Tailwind does not scan on its own. */
+@source '../../../../packages/ui/src';

@@ -1,0 +1,13 @@
+{
+  "extends": "@lumen/config/tsconfig/node.json",
+  "compilerOptions": {
+    "rootDir": ".",
+    "outDir": "dist",
+    "noEmit": true,
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+    "isolatedModules": false,
+    "incremental": false
+  },
+  "include": ["src", "prisma", "test", "prisma.config.ts", "vitest.config.mts"]
+}
